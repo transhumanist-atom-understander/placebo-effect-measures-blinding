@@ -24,6 +24,73 @@ As for Hanson's post, after some digging [I found that the culprit was misreport
 Though we still talk about "the placebo effect" on LW, the scope and magnitude are far more limited than what we used to have in mind.
 At least what we used to mean by it has been refuted.
 
+## placebos in trials vs as treatments
+
+placebos are part of the practice of clinical trials.
+You give them to the control group
+
+i believe in a "placebo effect" in that i think that a control group will report different outcomes depending on whether they have a placebo.
+If they didn't we wouldn't need them
+
+but for a while there was widespread belief in a _therapeutic_ effect of placebos, like that a doctor should maybe give a placebo to their patient to help their condition.
+This would be outside of clinical trials, but inspired by the improvements in the patient's conditions seen in the control arms of clinical trials
+
+to be clear, by improvements i mean the before vs after comparisons, which can be dramatic.
+But in depression for example you see big improvements not only in the trial's control group but [but also on the trial's waitlist](https://doi.org/10.1016/S0165-0327(00)00304-9).
+When you actually compare a placebo vs a no pill group side by side, it's not so dramatic.
+
+In fact the original Hróbjartsson and Gøtzsche meta-analysis, where they collected three-armed trials that had both placebo and untreated control groups, was a framed as a response to the then-popular idea of a placebo as a therapy to be prescribed by doctors.
+To get some documentation of this belief in placebos as therapy, I looked at what they cited for their intro sentence "the clinical use of placebo has been advocated in editorials and articles in leading journals".
+
+[One article is from scientific american](https://www.scientificamerican.com/article/the-placebo-effect/).
+It's by a psychiatrist, arguing that doctors should prescribe placebo treatments to benefit their patient's conditions.
+
+The article came off to me as sleazy?
+A lot of it is about the important healing power of a patient's faith in their doctor.
+Very theatrical.
+If that's what the patient needs to recover from their illness... well, it seems very convenient for the doctor, doesn't it.
+
+But yeah, the article asks,
+
+> What about the deliberate use of placebos? Should physicians, in order to take advantage of the placebo effect, prescribe drugs or procedures that they know to be of no intrinsic value?
+
+And its answer is yes.
+Concluding sentence:
+
+> As physicians, we should respect the benefits of placebos—their safety, effectiveness and low cost—and bring the full advantage of these benefits into our everyday practices.
+
+That's after some complicated advice on how to talk around the fact that the treatment doesn't do anything except by way of the patient's beliefs and attitude.
+He even gives a sample of what you could say to the patient, which seems to me to equivocate, just saying that this pill or herbal tea has benefited people by some unknown mechanism.
+
+Okay, tangent, I'm basing this mainly on just keyword match.
+Like "the symbols and rituals of healing".
+Or "pills and other symbols of the physician's healing arts".
+Is this... Jungian?
+
+So that was popular exposition.
+The other article I looked at was in The Lancet, so targeted at doctors.
+"[Harnessing placebo effects in health care](https://doi.org/10.1016/S0140-6736(94)91647-0)".
+The writing is more jargony, given as a list of practical recommendations.
+
+It's also much sleazier.
+It advises on how to maintain "the illusion of control".
+"Improve publicity about successes, and suppress publicity about complaints"... can you say that?
+For the benefit of the patients of course:
+
+> Suppression of publicity about complaints may be beneficial because the effectiveness of a doctor will be reduced by anything that undermines faith.
+
+Citation needed, not that the citations in this article are so convincing.
+
+Well... I guess all I really needed from these articles was the documentation that people really were recommending you give placebo treatment to your patients.
+Citing the improvements in placebo arms of trials, without looking at patients who didn't get placebo, who have about the same outcomes.
+That's why Hróbjartsson and Gøtzsche had to do it I guess.
+
+I'm not sure about doctors, but we definitely still have the idea, fake medicine helps people.
+I don't think so, and I think the people promoting it have clear selfish motives, but... I mean... look, maybe it does, maybe it doesn't, everybody has to form their own opinion.
+
+So, my own personal opinion is: controlling a clinical trial is the only worthwhile use of placebos.
+But whatever you believe about placebos as treatment, I want to emphasize that this is not supported by clinical trials, by how the placebo group does in the trials.
+
 ## The placebo effect now
 
 I don't know of any credible evidence that a placebo can fight a virus, or improves objective physiological measures.
