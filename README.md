@@ -5,56 +5,26 @@ The placebo effect "works not only subjectively (ie you feel less pain) but obje
 
 These were not just rationalist misunderstandings of mainstream thought.
 Beecher's "Powerful Placebo" paper also claimed objective effects, and cited an effect on the common cold (where "effect", again, was just a before vs after comparison).
-As for Hanson's post, after some digging [I found that the culprit was misreporting by _New Scientist_](https://www.lesswrong.com/posts/kpd83h5XHgWCxnv3h/why-i-don-t-believe-in-the-placebo-effect#Example__The_common_cold).
 
-For a while there was widespread belief in a _therapeutic_ effect of placebos, like that a doctor should maybe give a placebo to their patient to help their condition.
+## Placebos in clinical trials vs as therapy
 
-[One article is from scientific american](https://www.scientificamerican.com/article/the-placebo-effect/).
-It's by a psychiatrist, arguing that doctors should prescribe placebo treatments to benefit their patient's conditions.
+Placebos are given to patients in the control group of randomized trials.
+Talk of a dramatic "placebo effect" was originally inspired by the recovery of patients in trial control groups.
+In trials of depression, for example, [a score measuring the symptoms of depression decreases by about 80% as much in the placebo group as the drug group](https://doi.org/10.1371/journal.pmed.0050045).
 
-The article came off to me as sleazy?
-A lot of it is about the important healing power of a patient's faith in their doctor.
-Very theatrical.
-If that's what the patient needs to recover from their illness... well, it seems very convenient for the doctor, doesn't it.
+But [depression mostly comes in episodes measured in months](https://doi.org/10.1192/bjp.181.3.208), so you should expect the patient to recover whether or not they get a placebo.
+We see improvements not only in depression trial control groups [but also on depression trial waitlists](https://doi.org/10.1016/S0165-0327(00)00304-9).
 
-But yeah, the article asks,
+Nevertheless, the improvements in placebo groups inspired the _therapeutic_ use of placebos.
+One psychiatrist made the case for this to the public in [_Scientific American_](https://www.scientificamerican.com/article/the-placebo-effect/):
 
 > What about the deliberate use of placebos? Should physicians, in order to take advantage of the placebo effect, prescribe drugs or procedures that they know to be of no intrinsic value?
 
-And its answer is yes.
 Concluding sentence:
 
 > As physicians, we should respect the benefits of placebos—their safety, effectiveness and low cost—and bring the full advantage of these benefits into our everyday practices.
 
-That's after some complicated advice on how to talk around the fact that the treatment doesn't do anything except by way of the patient's beliefs and attitude.
-He even gives a sample of what you could say to the patient, which seems to me to equivocate, just saying that this pill or herbal tea has benefited people by some unknown mechanism.
-
-So that was popular exposition.
-The other article I looked at was in The Lancet, so targeted at doctors.
-"[Harnessing placebo effects in health care](https://doi.org/10.1016/S0140-6736(94)91647-0)".
-The writing is more jargony, given as a list of practical recommendations.
-
-It's also much sleazier.
-It advises on how to maintain "the illusion of control".
-"Improve publicity about successes, and suppress publicity about complaints"... can you say that?
-For the benefit of the patients of course:
-
-> Suppression of publicity about complaints may be beneficial because the effectiveness of a doctor will be reduced by anything that undermines faith.
-
-Citation needed, not that the citations in this article are so convincing.
-
-## What's the placebo effect
-
-This would be outside of clinical trials, but inspired by the improvements in the patient's conditions seen in the control arms of clinical trials.
-
-In a controlled trial, the patients in the control group get better too.
-In trials of depression, for example, [a score measuring the symptoms of depression decreases by about 80% as much in the placebo group as the drug group](https://doi.org/10.1371/journal.pmed.0050045).
-
-Talk of a dramatic "placebo effect" was originally inspired by such improvements.
-Before-vs-after comparisons constitute almost the entirety of [Beecher's influential 1955 paper "The Powerful Placebo"](https://archive.org/download/sim_jama_1955-12-24_159_17/sim_jama_1955-12-24_159_17.pdf#page=46).
-
-But of course the patients may have improved as much if they had simply been sent home instead of being included in the control group of a trial.
-For example, [depression mostly comes in episodes measured in months](https://doi.org/10.1192/bjp.181.3.208), so we see improvements not only in depression trial control groups [but also on depression trial waitlists](https://doi.org/10.1016/S0165-0327(00)00304-9).
+More technical advice, doctor to doctor, could be found in a _Lancet_ paper, "[Harnessing placebo effects in health care](https://doi.org/10.1016/S0140-6736(94)91647-0)".
 
 ## The placebo effect now
 
