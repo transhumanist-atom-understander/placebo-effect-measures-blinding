@@ -37,10 +37,12 @@ I don't know of any credible evidence that a placebo can fight a virus, or impro
 I mentioned a Hanson post on the common cold earlier, but after some digging [I found that it was based on misreporting by _New Scientist_](https://www.lesswrong.com/posts/kpd83h5XHgWCxnv3h/why-i-don-t-believe-in-the-placebo-effect#Example__The_common_cold).
 
 But for pain, nausea, and depression, which are evaluated by self-reports, Hróbjartsson & Gøtzsche did find a difference between the placebo group and the no-pill group.
-(Actually, not all interventions were pills, and not all placebos were inert pills, but I will continue to talk about a "no-pill group" since I can't think of a better term.)
 We can quantify it with standardized mean difference (SMD), the difference between groups relative to the variation within groups.
 H&G found about 0.25 for all three conditions.
-(The depression result was not statistically significant, but [I've previously explained](https://www.lesswrong.com/posts/kpd83h5XHgWCxnv3h/why-i-don-t-believe-in-the-placebo-effect#Examples__Depression) why I think it should be taken as seriously as the others.)
+
+Some caveats.
+Not all placebos were pills, but I'll keep saying "no-pill" group.
+Also, the depression result was not statistically significant, but [I've previously explained](https://www.lesswrong.com/posts/kpd83h5XHgWCxnv3h/why-i-don-t-believe-in-the-placebo-effect#Examples__Depression) why I think it should be taken as seriously as the others.
 
 ## What does this mean for placebos as therapy?
 
@@ -63,7 +65,7 @@ Therefore I think of the statistical placebo effect as a measurement of the impo
 ## Placebo groups in trials don't support therapeutic use
 
 I don't expect everyone to agree with me that placebos do nothing for the patient.
-The people who think placebos can help base this on their experiences with patients, or on what they've read or seen of the apparent benefits of traditional medical practices that cannot possibly work.
+The people who think placebos can help base this on their experiences with patients, or on what they've read or seen of the apparent benefits of traditional medical practices that cannot possibly work as advertised.
 
 What I think I can say for sure though is that the use of placebos is not actually supported by what once seemed to be the most powerful piece of evidence in favor: the improvements in placebo groups in clinical trials.
 
