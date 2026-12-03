@@ -81,8 +81,7 @@ The placebo effect was recruited to show there's at least one scientifically con
 For example, the 2009 Scott Alexander post I linked above was about Scott Adams's affirmation practice.
 
 This was after the Hróbjartsson & Gøtzsche meta-analysis, but before LessWrongers learned about it ([thanks in part to Scott](https://slatestarcodex.com/2018/01/31/powerless-placebos/)).
-But I don't think this rhetorical use of the placebo effect has taken its cue to leave.
+But you may still be hearing people saying similar things.
 
-If positive thinking or even magical practices seem to benefit people, that's a reason to believe in a therapeutic placebo.
-But the other direction doesn't work: we can no longer say, there's at least this one scientific example, so we should take this kind of thing seriously.
-
+If someone is telling you they think that some practice helps by way of belief that it helps, well I probably don't agree, but whatever.
+But if they're telling you to take the possibility seriously because there's at least one scientifically confirmed example of this kind of thing, the placebo effect we see in clinical trials, then I hope now you know better.
