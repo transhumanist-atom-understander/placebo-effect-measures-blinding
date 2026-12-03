@@ -4,7 +4,7 @@ In [a 2009 post by Scott Alexander](https://www.lesswrong.com/posts/B4AyJXYPpGbB
 [From Robin Hanson in 2012](https://web.archive.org/web/20230206214113/https://www.overcomingbias.com/2012/09/placebos-show-care.html), you may have heard that placebos fight cold infections by ramping up your immune system.
 
 These were not just rationalist misunderstandings of mainstream thought.
-Beecher's 1955 "Powerful Placebo" paper also claimed objective effects, and cited an effect on the common cold (where "effect" was just a before vs after comparison).
+[Beecher's 1955 "Powerful Placebo" paper](https://doi.org/10.1001/jama.1955.02960340022006) also claimed objective effects, and cited an effect on the common cold (where "effect" was just a before vs after comparison).
 
 ## Placebos in clinical trials vs as therapy
 
