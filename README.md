@@ -42,18 +42,33 @@ We can quantify it with standardized mean difference (SMD), the difference betwe
 H&G found about 0.25 for all three conditions.
 (The depression result was not statistically significant, but [I've previously explained](https://www.lesswrong.com/posts/kpd83h5XHgWCxnv3h/why-i-don-t-believe-in-the-placebo-effect#Examples__Depression) why I think it should be taken as seriously as the others.)
 
-Typical drug effects for antidepressants aren't much higher than that, but those are by comparison to a placebo group.
+## What does this mean for placebos as therapy?
 
-## The placebo effect assuming placebos do nothing
+The placebo effect is small, but typical drug effects for antidepressants aren't much higher than that.
+I still think antidepressants work despite the small effect size.
+Yet I am not convinced by the statistical placebo effect that there is a therapeutic placebo effect that would justify doctors giving fake medicine to their patients.
 
-And we see in the H&G meta-analysis that the placebo and no-pill groups do have some small difference in reported outcome.
-No larger, I think, than we might expect for the effect of expectations on reports that justifies blinding.
-Furthermore, the pattern seems right: the "placebo effect" is largest for patient-reported outcomes, whereas observer-reported outcomes had a SMD of only 0.13.
+The antidepressant effect is impressive because it’s a comparison to a placebo group.
+If they did nothing, the SMD would be zero, nothing differs between the groups except for whether the chemicals in the pill.
 
-## The rhetorical role of the placebo effect
+But comparing the placebo group to the no-pill group...
+I do think the placebos do nothing for the patient.
+Yet I am not surprised to see a difference.
+The no-pill group knows they're not getting a medicine, the placebo group is taking a pill.
+I would expect this to affect how they report their symptoms.
 
-I at least don't think the placebo effect, as we now understand it, is up to the task some set it to: demonstrating the plausibility of the power of belief.
-Even if we don't mean the supernatural [law of attraction](https://en.wikipedia.org/wiki/Law_of_attraction_(New_Thought)), and instead just a subconscious effect on behavior, the power of positive thinking is hard to judge and subject to confirmation bias.
-The placebo effect is recruited to show there's at least one scientifically confirmed example where a belief in a positive outcome brings it about.
-For example, the 2009 Scott Alexander post I linked above was about Scott Adams's affirmation practice.
-It's past time for the placebo effect to retire from this work.
+In fact this is precisely why we use placebo in clinical trials.
+Therefore I think of the statistical placebo effect as a measurement of the importance of placebo control.
+
+## Placebo groups in trials don't support therapeutic use
+
+I don't expect everyone to agree with me that placebos do nothing for the patient.
+The people who think placebos can help base this on their experiences with patients, or on what they've read or seen of the apparent benefits of traditional medical practices that cannot possibly work.
+
+What I think I can say for sure though is that the use of placebos is not actually supported by what once seemed to be the most powerful piece of evidence in favor: the improvements in placebo groups in clinical trials.
+
+If you believe placebos have therapeutic value, you'll also believe the improvements we see in clinical trial placebo groups are at least partly due to the therapeutic placebo effect.
+I don't agree but I don't have objective evidence to point to.
+So, sure, based on your life experience and reading that has convinced you that placebos hvae therapeutic value, that's how you'll interpret what you see in clinical trials.
+
+But we can't go the other way anymore, from observations in clinical trials to placebo therapy.
