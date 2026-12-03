@@ -81,8 +81,8 @@ The idea of a therapeutic placebo is important beyond the narrow context of a do
 The placebo effect was recruited to show there's at least one scientifically confirmed example where a belief in a positive outcome brings it about.
 For example, the 2009 Scott Alexander post I linked above was about Scott Adams's affirmation practice.
 
-That was before we knew about the Hróbjartsson & Gøtzsche meta-analysis ([which Scott was posting about before me](https://slatestarcodex.com/2018/01/31/powerless-placebos/)).
-But I think this rhetorical use of the placebo effect has taken its cue to leave.
+This was after the Hróbjartsson & Gøtzsche meta-analysis, but before we knew about it on LessWrong ([thanks in part to Scott](https://slatestarcodex.com/2018/01/31/powerless-placebos/)).
+But I don't think this rhetorical use of the placebo effect has taken its cue to leave.
 
 If positive thinking or even magical practices seem to benefit people, that's a reason to believe in a therapeutic placebo.
 But the other direction doesn't work: we can no longer say, there's at least this one scientific example, so we should take this kind of thing seriously.
