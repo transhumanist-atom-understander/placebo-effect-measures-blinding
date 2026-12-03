@@ -51,7 +51,7 @@ I still think antidepressants work despite the small effect size.
 Yet I am not convinced by the statistical placebo effect that there is a therapeutic placebo effect that would justify doctors giving fake medicine to their patients.
 
 The antidepressant effect is impressive because it’s a comparison to a placebo group.
-If they did nothing, the SMD would be zero, nothing differs between the groups except for whether the chemicals in the pill.
+If antidepressants did nothing, the SMD would be zero, because nothing differs between the groups except for whether the chemical is in the pill.
 
 But comparing the placebo group to the no-pill group...
 I don't think placebos help the patient.
@@ -59,8 +59,8 @@ Yet I am not surprised to see a difference.
 The no-pill group knows they're not getting a medicine, whereas the placebo group is taking a pill.
 I would expect this to affect how they report their symptoms.
 
-In fact this is precisely why we use placebo in clinical trials.
-Therefore I think of the statistical placebo effect as a measurement of the importance of placebo control.
+In fact this is precisely why we use placebos in clinical trials.
+Therefore I think of the statistical placebo effect as a measurement of the importance of a placebo control.
 
 ## Placebo groups in trials don't support therapeutic use
 
