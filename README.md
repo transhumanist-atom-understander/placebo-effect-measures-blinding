@@ -69,8 +69,7 @@ The people who think placebos can help base this on their experiences with patie
 
 What I think I can say for sure, though, is that the use of placebos is not actually supported by what once seemed to be the most powerful piece of evidence in favor: the improvements in placebo groups in clinical trials.
 
-If you believe placebos have therapeutic value, you'll also believe the improvements we see in clinical trial placebo groups are at least partly due to the therapeutic placebo effect.
-I don't agree, but we're both interpreting it in terms of our general knowledge and life experience, and there's not much to say.
+If you placebos have therapeutic value, then that must be part of the improvements we see in clinical trial placebo groups.
 
 But we can't go the other way anymore, and say that placebo groups in clinical trials support placebos as therapy.
 
