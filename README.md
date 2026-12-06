@@ -39,10 +39,7 @@ Such trials were collected into [a meta-analysis of the placebo effect](https://
 I'll use a few statistics from [an updated meta-analysis with more trials](https://pubmed.ncbi.nlm.nih.gov/20091554/), though I previously posted [a more extensive discussion](https://www.lesswrong.com/posts/kpd83h5XHgWCxnv3h/why-i-don-t-believe-in-the-placebo-effect).
 
 The Hróbjartsson & Gøtzsche meta-analysis focused especially on pain, nausea, and depression.
-I don't know of any credible evidence that a placebo can fight a virus, or improve objective physiological measures.
-I mentioned a Hanson post on the common cold earlier, but after some digging [I found that it was based on misreporting by _New Scientist_](https://www.lesswrong.com/posts/kpd83h5XHgWCxnv3h/why-i-don-t-believe-in-the-placebo-effect#Example__The_common_cold).
-
-But for pain, nausea, and depression, which are evaluated by self-reports, Hróbjartsson & Gøtzsche did find a difference between the placebo group and the no-pill group.
+They did find a difference between the placebo group and the no-pill group.
 We can quantify it with standardized mean difference (SMD), the difference between groups relative to the variation within groups.
 H&G found about 0.25 for all three conditions.
 
@@ -52,18 +49,20 @@ Also, the depression result was not statistically significant, but [I've previou
 
 ## What does this mean for placebos as therapy?
 
-The placebo effect is small, but typical drug effects for antidepressants aren't much higher than that.
-I still think antidepressants work despite the small effect size.
-Yet I am not convinced by the statistical placebo effect that there is a therapeutic placebo effect that would justify doctors giving fake medicine to their patients.
+I don't know of any credible evidence that a placebo can fight a virus, or improve objective physiological measures.
+I mentioned a Hanson post on the common cold earlier, but after some digging [I found that it was based on misreporting by _New Scientist_](https://www.lesswrong.com/posts/kpd83h5XHgWCxnv3h/why-i-don-t-believe-in-the-placebo-effect#Example__The_common_cold).
+
+The Hróbjartsson & Gøtzsche meta-analysis shows that for conditions where we rely heavily on self-reports, there is a statistical placebo effect.
+But I am fully convinced of their case against a therapeutic placebo effect that would justify giving placebos to patients.
+
+This is not because I think a 0.25 SMD is so small we can just ignore it.
+Typical drug effects for antidepressants aren't much higher than that, and I'm convinced that they work.
 
 The antidepressant effect is impressive because it's a comparison to a placebo group.
 If antidepressants did nothing, the SMD would be zero, because nothing differs between the groups except for whether the chemical is in the pill.
 
-But comparing the placebo group to the no-pill group...
-I don't think placebos help the patient.
-Yet I am not surprised to see a difference.
-The no-pill group knows they're not getting a medicine, whereas the placebo group is taking a pill.
-I would expect this to affect how they report their symptoms.
+But comparing the placebo group to the no-pill group... I'm not surprised to see a difference, even assuming placebos provide no benefit to the patient.
+We are relying on self-reports, and the placebo group and the no-pill group are not going to report their experiences the same way.
 
 In fact this is precisely why we use placebos in clinical trials.
 Therefore I think of the statistical placebo effect as a measurement of the importance of a placebo control.
@@ -73,7 +72,7 @@ Therefore I think of the statistical placebo effect as a measurement of the impo
 I don't expect everyone to agree with me that placebos do nothing for the patient.
 The people who think placebos can help base this on their experiences with patients, or on what they've read or seen of the apparent benefits of traditional medical practices that cannot possibly work as advertised.
 
-What I think I can say for sure, though, is that the use of placebos is not actually supported by what once seemed to be the most powerful piece of evidence in favor: the improvements in placebo groups in clinical trials.
+What I think I can say for sure, though, is that the use of placebos is not actually supported by what once seemed to be the most powerful evidence in favor: the improvements in placebo groups in clinical trials.
 
 If placebos have therapeutic value, then that must be part of the improvements we see in clinical trial placebo groups.
 
