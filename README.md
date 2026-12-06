@@ -78,15 +78,3 @@ What I think I can say for sure, though, is that the use of placebos is not actu
 If placebos have therapeutic value, then that must be part of the improvements we see in clinical trial placebo groups.
 
 But we can't go the other way anymore, and say that placebo groups in clinical trials support placebos as therapy.
-
-## The rhetorical role of the placebo effect
-
-The idea of a therapeutic placebo is important beyond the narrow context of a doctor's office.
-The placebo effect was recruited to show there's at least one scientifically confirmed example where a belief in a positive outcome brings it about.
-For example, the 2009 Scott Alexander post I linked above was about Scott Adams's affirmation practice.
-
-This was after the Hróbjartsson & Gøtzsche meta-analysis, but before LessWrongers learned about it ([thanks in part to Scott](https://slatestarcodex.com/2018/01/31/powerless-placebos/)).
-But you may still be hearing people saying similar things.
-
-If someone is telling you they think that some practice helps by way of belief that it helps, well I probably don't agree, but whatever.
-But if they're telling you to take the possibility seriously because there's at least one scientifically confirmed example of this kind of thing, the placebo effect we see in clinical trials, then I hope now you know better.
