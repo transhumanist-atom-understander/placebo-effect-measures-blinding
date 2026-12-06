@@ -1,10 +1,16 @@
 ## The placebo effect we used to believe in
 
+I don't believe in the placebo effect.
+Many on LessWrong do, but the placebo effect they beleive in seems not that interesting or important: a small benefit for conditions that are to a great degree subjective, like fatigue or pain.
+
+This is far from the placebo effect we used to believe in, in both scope and magnitude.
 In [a 2009 post by Scott Alexander](https://www.lesswrong.com/posts/B4AyJXYPpGbBmxQzd/what-i-tell-you-three-times-is-true), you may have read that the placebo effect "works not only subjectively (ie you feel less pain) but objectively (ie ulcers heal more quickly, inflammation decreases)".
 [From Robin Hanson in 2012](https://web.archive.org/web/20230206214113/https://www.overcomingbias.com/2012/09/placebos-show-care.html), you may have heard that placebos fight cold infections by ramping up your immune system.
 
 These were not just rationalist misunderstandings of mainstream thought.
 [Beecher's 1955 "Powerful Placebo" paper](https://doi.org/10.1001/jama.1955.02960340022006) also claimed objective effects, and cited an effect on the common cold (where "effect" was just a before vs after comparison).
+
+Why did anyone believe in such a dramatic placebo effect in the first place, and what happened to it?
 
 ## Placebos in clinical trials vs as therapy
 
